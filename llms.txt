@@ -241,5 +241,5 @@ Every article is free and complete. Nothing is behind an email or an account.
 
 ## The app behind the method
 
-- [Handstand Pro for iPhone](https://handstandpro.app/en/): the method above, implemented. A two-minute level test sets the starting point, each step opens only once its criterion is met, holds are timed and kept, and every drill has its demonstration video. Those are the parts a written guide cannot carry out for the reader. Available in the same four languages.
+- [Handstand Pro for iPhone and Android](https://handstandpro.app/en/): the method above, implemented. A two-minute level test sets the starting point, each step opens only once its criterion is met, holds are timed and kept, and every drill has its demonstration video. Those are the parts a written guide cannot carry out for the reader. Available in the same four languages.
 

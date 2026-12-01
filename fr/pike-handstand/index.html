@@ -65,7 +65,7 @@ if (tz && !/^(Europe|Arctic)\/|^Atlantic\/(Reykjavik|Canary|Madeira|Azores|Faroe
 <div class="promo" id="promo" hidden data-labels="Black Friday|Cyber Week|Derniers jours">
   <div class="promo-in">
     <p><span class="promo-label"></span> : 6 mois de Handstand Pro pour 9,99 €, en un seul paiement<span class="promo-until">, jusqu'au 4 décembre.</span></p>
-    <a class="promo-cta" href="https://apps.apple.com/fr/app/handstand-pro/id6780564521?pt=127301241&ct=BlackFriday-LearnFR&mt=8">Voir l'offre</a>
+    <a class="promo-cta" href="https://apps.apple.com/fr/app/handstand-pro/id6780564521?pt=127301241&ct=BlackFriday-LearnFR&mt=8" data-play="https://play.google.com/store/apps/details?id=com.handstandpro.handstandpro&amp;hl=fr&amp;referrer=utm_source%3Dlearn%26utm_campaign%3DBlackFriday-LearnFR">Voir l'offre</a>
   </div>
   <button type="button" aria-label="Fermer">×</button>
 </div>
@@ -88,7 +88,7 @@ if (tz && !/^(Europe|Arctic)\/|^Atlantic\/(Reykjavik|Canary|Madeira|Azores|Faroe
   <div class="header-inner">
     <a class="brand" href="https://handstandpro.app/fr/"><img src="/assets/img/logo.png" alt="Handstand Pro" width="28" height="28"> Handstand&nbsp;Pro</a>
     <nav class="site-nav" aria-label="Navigation principale"><a href="/fr/apprendre-le-handstand/">Guide complet</a><a href="/fr/exercices/">Exercices</a><a href="/fr/faq-handstand/">FAQ</a></nav>
-    <a class="header-cta" href="https://apps.apple.com/fr/app/handstand-pro/id6780564521?pt=127301241&amp;ct=LearnFR-Header&amp;mt=8">Télécharger l'application</a>
+    <a class="header-cta" href="https://apps.apple.com/fr/app/handstand-pro/id6780564521?pt=127301241&amp;ct=LearnFR-Header&amp;mt=8" data-play="https://play.google.com/store/apps/details?id=com.handstandpro.handstandpro&amp;hl=fr&amp;referrer=utm_source%3Dlearn%26utm_campaign%3DLearnFR-Header">Télécharger l'application</a>
     <details class="langs">
       <summary aria-label="Langue">FR</summary>
       <nav aria-label="Langue"><a href="/en/pike-handstand/" hreflang="en" lang="en">EN  English</a><a href="/es/pike-parada-de-manos/" hreflang="es" lang="es">ES  Español</a><a href="/pt/pike-parada-de-mao/" hreflang="pt" lang="pt">PT  Português</a></nav>
@@ -139,9 +139,9 @@ Au début, quelques séries de quinze à vingt secondes. Tenir plus longtemps av
 <aside class="cta">
 <p class="cta-title">Du premier pike jusqu'au press, dans l'ordre</p>
 <p>Handstand Pro vous fait monter la tête en bas pas à pas, du pike au sol jusqu'à l'équilibre libre, avec le chronomètre et les séries comptés pour vous.</p>
-<p>Sur l'App Store (iPhone). Un achat unique pour l'avoir à vie, ou un abonnement mensuel ou annuel avec 7 jours d'essai gratuit. Pas de compte à créer.</p>
+<p>Sur l'App Store (iPhone) et Google Play (Android). Un achat unique pour l'avoir à vie, ou un abonnement mensuel ou annuel avec 7 jours d'essai gratuit. Pas de compte à créer.</p>
 <figure class="cta-review"><blockquote><p>J'arrive maintenant à tenir plusieurs secondes sans mur ce qui est un bel exploit pour moi !</p></blockquote><figcaption>MartitaB., avis App Store, France</figcaption></figure>
-<a class="btn" href="https://apps.apple.com/fr/app/handstand-pro/id6780564521?pt=127301241&ct=LearnFR-Article&mt=8">Télécharger l'application</a>
+<a class="btn" href="https://apps.apple.com/fr/app/handstand-pro/id6780564521?pt=127301241&ct=LearnFR-Article&mt=8" data-play="https://play.google.com/store/apps/details?id=com.handstandpro.handstandpro&amp;hl=fr&amp;referrer=utm_source%3Dlearn%26utm_campaign%3DLearnFR-Article">Télécharger l'application</a>
 <a class="cta-prices" href="https://handstandpro.app/fr/#prix">Voir les prix</a>
 </aside>
 <p class="backlink">Retour au guide complet : <a href="/fr/apprendre-le-handstand/">Comment apprendre le handstand</a></p>
@@ -151,5 +151,15 @@ Au début, quelques séries de quinze à vingt secondes. Tenir plus longtemps av
   <p class="footer-legal">Contenus publiés à titre informatif, qui ne remplacent pas un avis médical. En cas de douleur ou de doute sur votre état de santé, consultez un professionnel.</p>
   <p class="footer-note">Handstand Pro · 2026</p>
 </footer>
+<script>
+(function(){
+  if(!/Android/i.test(navigator.userAgent))return;
+  document.querySelectorAll("a[data-play]").forEach(function(a){
+    a.href=a.getAttribute("data-play");
+    var i=a.querySelector("img[data-play-src]");
+    if(i){i.src=i.getAttribute("data-play-src");i.width=+i.getAttribute("data-play-width");i.alt=i.getAttribute("data-play-alt");}
+  });
+})();
+</script>
 </body>
 </html>

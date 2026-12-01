@@ -65,7 +65,7 @@ if (tz && !/^(Europe|Arctic)\/|^Atlantic\/(Reykjavik|Canary|Madeira|Azores|Faroe
 <div class="promo" id="promo" hidden data-labels="Black Friday|Cyber Week|Últimos días">
   <div class="promo-in">
     <p><span class="promo-label"></span>: 6 meses de Handstand Pro por 9,99 €, en un solo pago<span class="promo-until">, hasta el 4 de diciembre.</span></p>
-    <a class="promo-cta" href="https://apps.apple.com/es/app/handstand-pro/id6780564521?pt=127301241&ct=BlackFriday-LearnES&mt=8">Ver la oferta</a>
+    <a class="promo-cta" href="https://apps.apple.com/es/app/handstand-pro/id6780564521?pt=127301241&ct=BlackFriday-LearnES&mt=8" data-play="https://play.google.com/store/apps/details?id=com.handstandpro.handstandpro&amp;hl=es&amp;referrer=utm_source%3Dlearn%26utm_campaign%3DBlackFriday-LearnES">Ver la oferta</a>
   </div>
   <button type="button" aria-label="Cerrar">×</button>
 </div>
@@ -88,7 +88,7 @@ if (tz && !/^(Europe|Arctic)\/|^Atlantic\/(Reykjavik|Canary|Madeira|Azores|Faroe
   <div class="header-inner">
     <a class="brand" href="https://handstandpro.app/es/"><img src="/assets/img/logo.png" alt="Handstand Pro" width="28" height="28"> Handstand&nbsp;Pro</a>
     <nav class="site-nav" aria-label="Navegación principal"><a href="/es/aprender-parada-de-manos/">Guía completa</a><a href="/es/ejercicios/">Ejercicios</a><a href="/es/preguntas-frecuentes-handstand/">Preguntas frecuentes</a></nav>
-    <a class="header-cta" href="https://apps.apple.com/es/app/handstand-pro/id6780564521?pt=127301241&amp;ct=LearnES-Header&amp;mt=8">Descargar la aplicación</a>
+    <a class="header-cta" href="https://apps.apple.com/es/app/handstand-pro/id6780564521?pt=127301241&amp;ct=LearnES-Header&amp;mt=8" data-play="https://play.google.com/store/apps/details?id=com.handstandpro.handstandpro&amp;hl=es&amp;referrer=utm_source%3Dlearn%26utm_campaign%3DLearnES-Header">Descargar la aplicación</a>
     <details class="langs">
       <summary aria-label="Idioma">ES</summary>
       <nav aria-label="Idioma"><a href="/fr/combien-de-temps-apprendre-handstand/" hreflang="fr" lang="fr">FR  Français</a><a href="/en/how-long-to-learn-handstand/" hreflang="en" lang="en">EN  English</a><a href="/pt/quanto-tempo-para-aprender-parada-de-mao/" hreflang="pt" lang="pt">PT  Português</a></nav>
@@ -126,9 +126,9 @@ Un poco. Las palancas largas hacen el equilibrio más exigente y cada kilo se so
 <aside class="cta">
 <p class="cta-title">Tus segundos, negro sobre blanco</p>
 <p>Handstand Pro cronometra cada intento y te muestra tu progreso en un camino de habilidades. La motivación de los datos, justo cuando la sensación te dice que estás estancado.</p>
-<p>En la App Store (iPhone). Un pago único para tenerla de por vida, o una suscripción mensual o anual con 7 días de prueba gratis. Sin cuenta que crear.</p>
+<p>En la App Store (iPhone) y Google Play (Android). Un pago único para tenerla de por vida, o una suscripción mensual o anual con 7 días de prueba gratis. Sin cuenta que crear.</p>
 <figure class="cta-review"><blockquote><p>Ahora consigo aguantar varios segundos sin pared, ¡y para mí eso es toda una hazaña!</p></blockquote><figcaption>MartitaB., opinión en la App Store, Francia. Traducido del francés</figcaption></figure>
-<a class="btn" href="https://apps.apple.com/es/app/handstand-pro/id6780564521?pt=127301241&ct=LearnES-Article&mt=8">Descargar la aplicación</a>
+<a class="btn" href="https://apps.apple.com/es/app/handstand-pro/id6780564521?pt=127301241&ct=LearnES-Article&mt=8" data-play="https://play.google.com/store/apps/details?id=com.handstandpro.handstandpro&amp;hl=es&amp;referrer=utm_source%3Dlearn%26utm_campaign%3DLearnES-Article">Descargar la aplicación</a>
 <a class="cta-prices" href="https://handstandpro.app/es/#precios">Ver los precios</a>
 </aside>
 <p class="backlink">Volver a la guía completa: <a href="/es/aprender-parada-de-manos/">Cómo aprender la parada de manos</a></p>
@@ -138,5 +138,15 @@ Un poco. Las palancas largas hacen el equilibrio más exigente y cada kilo se so
   <p class="footer-legal">Contenidos publicados a título informativo, que no sustituyen a un consejo médico. En caso de dolor o de duda sobre tu estado de salud, consulta a un profesional.</p>
   <p class="footer-note">Handstand Pro · 2026</p>
 </footer>
+<script>
+(function(){
+  if(!/Android/i.test(navigator.userAgent))return;
+  document.querySelectorAll("a[data-play]").forEach(function(a){
+    a.href=a.getAttribute("data-play");
+    var i=a.querySelector("img[data-play-src]");
+    if(i){i.src=i.getAttribute("data-play-src");i.width=+i.getAttribute("data-play-width");i.alt=i.getAttribute("data-play-alt");}
+  });
+})();
+</script>
 </body>
 </html>
