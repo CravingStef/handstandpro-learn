@@ -2,38 +2,52 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://learn.handstandpro.app/fr/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://learn.handstandpro.app/fr/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://learn.handstandpro.app/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://learn.handstandpro.app/es/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://learn.handstandpro.app/pt/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://learn.handstandpro.app/de/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://learn.handstandpro.app/"/>
   </url>
   <url>
     <loc>https://learn.handstandpro.app/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://learn.handstandpro.app/fr/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://learn.handstandpro.app/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://learn.handstandpro.app/es/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://learn.handstandpro.app/pt/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://learn.handstandpro.app/de/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://learn.handstandpro.app/"/>
   </url>
   <url>
     <loc>https://learn.handstandpro.app/es/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://learn.handstandpro.app/fr/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://learn.handstandpro.app/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://learn.handstandpro.app/es/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://learn.handstandpro.app/pt/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://learn.handstandpro.app/de/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://learn.handstandpro.app/"/>
   </url>
   <url>
     <loc>https://learn.handstandpro.app/pt/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://learn.handstandpro.app/fr/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://learn.handstandpro.app/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://learn.handstandpro.app/es/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://learn.handstandpro.app/pt/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://learn.handstandpro.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://learn.handstandpro.app/"/>
+  </url>
+  <url>
+    <loc>https://learn.handstandpro.app/de/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://learn.handstandpro.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://learn.handstandpro.app/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://learn.handstandpro.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://learn.handstandpro.app/pt/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://learn.handstandpro.app/de/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://learn.handstandpro.app/"/>
   </url>
   <url>
@@ -43,6 +57,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://learn.handstandpro.app/en/learn-handstand/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://learn.handstandpro.app/es/aprender-parada-de-manos/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://learn.handstandpro.app/pt/aprender-parada-de-mao/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://learn.handstandpro.app/de/handstand-lernen/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://learn.handstandpro.app/en/learn-handstand/"/>
   </url>
   <url>
@@ -52,6 +67,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://learn.handstandpro.app/en/learn-handstand/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://learn.handstandpro.app/es/aprender-parada-de-manos/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://learn.handstandpro.app/pt/aprender-parada-de-mao/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://learn.handstandpro.app/de/handstand-lernen/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://learn.handstandpro.app/en/learn-handstand/"/>
   </url>
   <url>
@@ -61,6 +77,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://learn.handstandpro.app/en/learn-handstand/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://learn.handstandpro.app/es/aprender-parada-de-manos/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://learn.handstandpro.app/pt/aprender-parada-de-mao/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://learn.handstandpro.app/de/handstand-lernen/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://learn.handstandpro.app/en/learn-handstand/"/>
   </url>
   <url>
@@ -70,6 +87,17 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://learn.handstandpro.app/en/learn-handstand/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://learn.handstandpro.app/es/aprender-parada-de-manos/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://learn.handstandpro.app/pt/aprender-parada-de-mao/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://learn.handstandpro.app/de/handstand-lernen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://learn.handstandpro.app/en/learn-handstand/"/>
+  </url>
+  <url>
+    <loc>https://learn.handstandpro.app/de/handstand-lernen/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://learn.handstandpro.app/fr/apprendre-le-handstand/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://learn.handstandpro.app/en/learn-handstand/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://learn.handstandpro.app/es/aprender-parada-de-manos/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://learn.handstandpro.app/pt/aprender-parada-de-mao/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://learn.handstandpro.app/de/handstand-lernen/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://learn.handstandpro.app/en/learn-handstand/"/>
   </url>
   <url>
@@ -79,6 +107,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://learn.handstandpro.app/en/how-to-do-a-handstand-for-beginners/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://learn.handstandpro.app/es/como-hacer-parada-de-manos-principiantes/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://learn.handstandpro.app/pt/como-fazer-parada-de-mao-iniciantes/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://learn.handstandpro.app/de/handstand-fuer-anfaenger/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://learn.handstandpro.app/en/how-to-do-a-handstand-for-beginners/"/>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/OYK0sNssfOo/hqdefault.jpg</video:thumbnail_loc>
@@ -152,6 +181,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://learn.handstandpro.app/en/how-to-do-a-handstand-for-beginners/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://learn.handstandpro.app/es/como-hacer-parada-de-manos-principiantes/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://learn.handstandpro.app/pt/como-fazer-parada-de-mao-iniciantes/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://learn.handstandpro.app/de/handstand-fuer-anfaenger/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://learn.handstandpro.app/en/how-to-do-a-handstand-for-beginners/"/>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/OYK0sNssfOo/hqdefault.jpg</video:thumbnail_loc>
@@ -225,6 +255,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://learn.handstandpro.app/en/how-to-do-a-handstand-for-beginners/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://learn.handstandpro.app/es/como-hacer-parada-de-manos-principiantes/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://learn.handstandpro.app/pt/como-fazer-parada-de-mao-iniciantes/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://learn.handstandpro.app/de/handstand-fuer-anfaenger/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://learn.handstandpro.app/en/how-to-do-a-handstand-for-beginners/"/>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/OYK0sNssfOo/hqdefault.jpg</video:thumbnail_loc>
@@ -298,6 +329,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://learn.handstandpro.app/en/how-to-do-a-handstand-for-beginners/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://learn.handstandpro.app/es/como-hacer-parada-de-manos-principiantes/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://learn.handstandpro.app/pt/como-fazer-parada-de-mao-iniciantes/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://learn.handstandpro.app/de/handstand-fuer-anfaenger/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://learn.handstandpro.app/en/how-to-do-a-handstand-for-beginners/"/>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/OYK0sNssfOo/hqdefault.jpg</video:thumbnail_loc>
@@ -365,12 +397,87 @@
     </video:video>
   </url>
   <url>
+    <loc>https://learn.handstandpro.app/de/handstand-fuer-anfaenger/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://learn.handstandpro.app/fr/comment-faire-un-handstand-debutant/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://learn.handstandpro.app/en/how-to-do-a-handstand-for-beginners/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://learn.handstandpro.app/es/como-hacer-parada-de-manos-principiantes/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://learn.handstandpro.app/pt/como-fazer-parada-de-mao-iniciantes/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://learn.handstandpro.app/de/handstand-fuer-anfaenger/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://learn.handstandpro.app/en/how-to-do-a-handstand-for-beginners/"/>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/OYK0sNssfOo/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Halten mit dem Bauch zur Wand</video:title>
+      <video:description>Die Referenzposition für den Einstieg: die Hände etwa zwanzig Zentimeter vor der Wand, nur die Zehen berühren sie, die Schultern drücken vom Boden weg.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/OYK0sNssfOo</video:player_loc>
+      <video:duration>32</video:duration>
+      <video:publication_date>2026-09-13T09:41:21-07:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/zo1FMNl5ouQ/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Handgelenkkreisen</video:title>
+      <video:description>Die erste Übung jedes Aufwärmens für den Handstand: die Handgelenke mobilisieren, bevor sie dein Körpergewicht tragen.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/zo1FMNl5ouQ</video:player_loc>
+      <video:duration>24</video:duration>
+      <video:publication_date>2026-09-12T08:55:50-07:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/kdD7tEgEji4/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Hollow Body halten</video:title>
+      <video:description>Die gespannte Form, auf der jeder Handstand aufbaut, im Liegen trainiert, der untere Rücken fest am Boden.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/kdD7tEgEji4</video:player_loc>
+      <video:duration>22</video:duration>
+      <video:publication_date>2026-09-12T09:27:10-07:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/Ip_TEA8Rk0o/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Stütz mit den Füßen an der Wand</video:title>
+      <video:description>Die Füße auf Hüfthöhe an der Wand, das Gewicht Richtung Hände: die erste Überkopflast für die Schultern.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/Ip_TEA8Rk0o</video:player_loc>
+      <video:duration>26</video:duration>
+      <video:publication_date>2026-09-09T15:36:24-07:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/HyJJlobXncU/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Gehockt von der Wand runterkommen</video:title>
+      <video:description>Der sanfteste Weg, das Runterkommen zu lernen: Aus einer gehockten Position an der Wand löst sich eine Hand, dann folgen die Füße.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/HyJJlobXncU</video:player_loc>
+      <video:duration>20</video:duration>
+      <video:publication_date>2026-09-14T15:40:01-07:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/OpNey5Lp3Bw/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Die Wand hochlaufen</video:title>
+      <video:description>Aus dem Liegestütz mit den Füßen an der Wand kommen die Hände näher, während die Füße hochlaufen, dann geht es kontrolliert wieder runter.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/OpNey5Lp3Bw</video:player_loc>
+      <video:duration>25</video:duration>
+      <video:publication_date>2026-09-13T09:39:40-07:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/NKKAtcaK1fc/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Seitlich rausdrehen</video:title>
+      <video:description>Wenn der Handstand über die Senkrechte kippt, setzt eine Hand seitlich auf, die Hüfte dreht sich und du landest auf den Füßen.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/NKKAtcaK1fc</video:player_loc>
+      <video:duration>22</video:duration>
+      <video:publication_date>2026-09-14T15:44:52-07:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/6yR8yc_5fn8/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Die Zehen von der Wand lösen</video:title>
+      <video:description>Mit dem Bauch zur Wand berühren nur die Zehen sie: Du löst sie, indem du in die Finger drückst, und hältst die Balance, so lange es geht.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/6yR8yc_5fn8</video:player_loc>
+      <video:duration>53</video:duration>
+      <video:publication_date>2026-09-16T09:59:20-07:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
     <loc>https://learn.handstandpro.app/fr/combien-de-temps-apprendre-handstand/</loc>
     <lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://learn.handstandpro.app/fr/combien-de-temps-apprendre-handstand/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://learn.handstandpro.app/en/how-long-to-learn-handstand/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://learn.handstandpro.app/es/cuanto-tiempo-aprender-parada-de-manos/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://learn.handstandpro.app/pt/quanto-tempo-para-aprender-parada-de-mao/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://learn.handstandpro.app/de/wie-lange-handstand-lernen/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://learn.handstandpro.app/en/how-long-to-learn-handstand/"/>
   </url>
   <url>
@@ -380,6 +487,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://learn.handstandpro.app/en/how-long-to-learn-handstand/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://learn.handstandpro.app/es/cuanto-tiempo-aprender-parada-de-manos/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://learn.handstandpro.app/pt/quanto-tempo-para-aprender-parada-de-mao/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://learn.handstandpro.app/de/wie-lange-handstand-lernen/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://learn.handstandpro.app/en/how-long-to-learn-handstand/"/>
   </url>
   <url>
@@ -389,6 +497,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://learn.handstandpro.app/en/how-long-to-learn-handstand/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://learn.handstandpro.app/es/cuanto-tiempo-aprender-parada-de-manos/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://learn.handstandpro.app/pt/quanto-tempo-para-aprender-parada-de-mao/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://learn.handstandpro.app/de/wie-lange-handstand-lernen/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://learn.handstandpro.app/en/how-long-to-learn-handstand/"/>
   </url>
   <url>
@@ -398,6 +507,17 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://learn.handstandpro.app/en/how-long-to-learn-handstand/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://learn.handstandpro.app/es/cuanto-tiempo-aprender-parada-de-manos/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://learn.handstandpro.app/pt/quanto-tempo-para-aprender-parada-de-mao/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://learn.handstandpro.app/de/wie-lange-handstand-lernen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://learn.handstandpro.app/en/how-long-to-learn-handstand/"/>
+  </url>
+  <url>
+    <loc>https://learn.handstandpro.app/de/wie-lange-handstand-lernen/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://learn.handstandpro.app/fr/combien-de-temps-apprendre-handstand/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://learn.handstandpro.app/en/how-long-to-learn-handstand/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://learn.handstandpro.app/es/cuanto-tiempo-aprender-parada-de-manos/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://learn.handstandpro.app/pt/quanto-tempo-para-aprender-parada-de-mao/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://learn.handstandpro.app/de/wie-lange-handstand-lernen/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://learn.handstandpro.app/en/how-long-to-learn-handstand/"/>
   </url>
   <url>
@@ -407,6 +527,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://learn.handstandpro.app/en/wall-handstand-drills/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://learn.handstandpro.app/es/parada-de-manos-en-la-pared/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://learn.handstandpro.app/pt/parada-de-mao-na-parede/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://learn.handstandpro.app/de/handstand-an-der-wand/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://learn.handstandpro.app/en/wall-handstand-drills/"/>
   </url>
   <url>
@@ -416,6 +537,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://learn.handstandpro.app/en/wall-handstand-drills/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://learn.handstandpro.app/es/parada-de-manos-en-la-pared/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://learn.handstandpro.app/pt/parada-de-mao-na-parede/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://learn.handstandpro.app/de/handstand-an-der-wand/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://learn.handstandpro.app/en/wall-handstand-drills/"/>
   </url>
   <url>
@@ -425,6 +547,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://learn.handstandpro.app/en/wall-handstand-drills/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://learn.handstandpro.app/es/parada-de-manos-en-la-pared/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://learn.handstandpro.app/pt/parada-de-mao-na-parede/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://learn.handstandpro.app/de/handstand-an-der-wand/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://learn.handstandpro.app/en/wall-handstand-drills/"/>
   </url>
   <url>
@@ -434,6 +557,17 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://learn.handstandpro.app/en/wall-handstand-drills/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://learn.handstandpro.app/es/parada-de-manos-en-la-pared/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://learn.handstandpro.app/pt/parada-de-mao-na-parede/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://learn.handstandpro.app/de/handstand-an-der-wand/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://learn.handstandpro.app/en/wall-handstand-drills/"/>
+  </url>
+  <url>
+    <loc>https://learn.handstandpro.app/de/handstand-an-der-wand/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://learn.handstandpro.app/fr/handstand-contre-le-mur/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://learn.handstandpro.app/en/wall-handstand-drills/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://learn.handstandpro.app/es/parada-de-manos-en-la-pared/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://learn.handstandpro.app/pt/parada-de-mao-na-parede/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://learn.handstandpro.app/de/handstand-an-der-wand/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://learn.handstandpro.app/en/wall-handstand-drills/"/>
   </url>
   <url>
@@ -443,6 +577,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://learn.handstandpro.app/en/handstand-bail-out-fear-of-falling/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://learn.handstandpro.app/es/salir-de-la-parada-de-manos-miedo-a-caer/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://learn.handstandpro.app/pt/sair-da-parada-de-mao-medo-de-cair/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://learn.handstandpro.app/de/handstand-angst-vorm-fallen/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://learn.handstandpro.app/en/handstand-bail-out-fear-of-falling/"/>
   </url>
   <url>
@@ -452,6 +587,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://learn.handstandpro.app/en/handstand-bail-out-fear-of-falling/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://learn.handstandpro.app/es/salir-de-la-parada-de-manos-miedo-a-caer/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://learn.handstandpro.app/pt/sair-da-parada-de-mao-medo-de-cair/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://learn.handstandpro.app/de/handstand-angst-vorm-fallen/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://learn.handstandpro.app/en/handstand-bail-out-fear-of-falling/"/>
   </url>
   <url>
@@ -461,6 +597,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://learn.handstandpro.app/en/handstand-bail-out-fear-of-falling/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://learn.handstandpro.app/es/salir-de-la-parada-de-manos-miedo-a-caer/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://learn.handstandpro.app/pt/sair-da-parada-de-mao-medo-de-cair/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://learn.handstandpro.app/de/handstand-angst-vorm-fallen/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://learn.handstandpro.app/en/handstand-bail-out-fear-of-falling/"/>
   </url>
   <url>
@@ -470,6 +607,17 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://learn.handstandpro.app/en/handstand-bail-out-fear-of-falling/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://learn.handstandpro.app/es/salir-de-la-parada-de-manos-miedo-a-caer/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://learn.handstandpro.app/pt/sair-da-parada-de-mao-medo-de-cair/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://learn.handstandpro.app/de/handstand-angst-vorm-fallen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://learn.handstandpro.app/en/handstand-bail-out-fear-of-falling/"/>
+  </url>
+  <url>
+    <loc>https://learn.handstandpro.app/de/handstand-angst-vorm-fallen/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://learn.handstandpro.app/fr/sortir-du-handstand-peur-de-tomber/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://learn.handstandpro.app/en/handstand-bail-out-fear-of-falling/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://learn.handstandpro.app/es/salir-de-la-parada-de-manos-miedo-a-caer/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://learn.handstandpro.app/pt/sair-da-parada-de-mao-medo-de-cair/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://learn.handstandpro.app/de/handstand-angst-vorm-fallen/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://learn.handstandpro.app/en/handstand-bail-out-fear-of-falling/"/>
   </url>
   <url>
@@ -768,11 +916,12 @@
   </url>
   <url>
     <loc>https://learn.handstandpro.app/fr/stephane-perrin/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://learn.handstandpro.app/fr/stephane-perrin/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://learn.handstandpro.app/en/stephane-perrin/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://learn.handstandpro.app/es/stephane-perrin/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://learn.handstandpro.app/pt/stephane-perrin/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://learn.handstandpro.app/de/stephane-perrin/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://learn.handstandpro.app/en/stephane-perrin/"/>
   </url>
   <url>
@@ -782,6 +931,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://learn.handstandpro.app/en/stephane-perrin/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://learn.handstandpro.app/es/stephane-perrin/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://learn.handstandpro.app/pt/stephane-perrin/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://learn.handstandpro.app/de/stephane-perrin/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://learn.handstandpro.app/en/stephane-perrin/"/>
   </url>
   <url>
@@ -791,6 +941,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://learn.handstandpro.app/en/stephane-perrin/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://learn.handstandpro.app/es/stephane-perrin/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://learn.handstandpro.app/pt/stephane-perrin/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://learn.handstandpro.app/de/stephane-perrin/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://learn.handstandpro.app/en/stephane-perrin/"/>
   </url>
   <url>
@@ -800,6 +951,17 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://learn.handstandpro.app/en/stephane-perrin/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://learn.handstandpro.app/es/stephane-perrin/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://learn.handstandpro.app/pt/stephane-perrin/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://learn.handstandpro.app/de/stephane-perrin/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://learn.handstandpro.app/en/stephane-perrin/"/>
+  </url>
+  <url>
+    <loc>https://learn.handstandpro.app/de/stephane-perrin/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://learn.handstandpro.app/fr/stephane-perrin/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://learn.handstandpro.app/en/stephane-perrin/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://learn.handstandpro.app/es/stephane-perrin/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://learn.handstandpro.app/pt/stephane-perrin/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://learn.handstandpro.app/de/stephane-perrin/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://learn.handstandpro.app/en/stephane-perrin/"/>
   </url>
   <url>
@@ -809,6 +971,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://learn.handstandpro.app/en/safety-notice/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://learn.handstandpro.app/es/aviso-de-seguridad/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://learn.handstandpro.app/pt/aviso-de-seguranca/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://learn.handstandpro.app/de/sicherheitshinweis/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://learn.handstandpro.app/en/safety-notice/"/>
   </url>
   <url>
@@ -818,6 +981,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://learn.handstandpro.app/en/safety-notice/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://learn.handstandpro.app/es/aviso-de-seguridad/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://learn.handstandpro.app/pt/aviso-de-seguranca/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://learn.handstandpro.app/de/sicherheitshinweis/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://learn.handstandpro.app/en/safety-notice/"/>
   </url>
   <url>
@@ -827,6 +991,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://learn.handstandpro.app/en/safety-notice/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://learn.handstandpro.app/es/aviso-de-seguridad/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://learn.handstandpro.app/pt/aviso-de-seguranca/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://learn.handstandpro.app/de/sicherheitshinweis/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://learn.handstandpro.app/en/safety-notice/"/>
   </url>
   <url>
@@ -836,6 +1001,17 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://learn.handstandpro.app/en/safety-notice/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://learn.handstandpro.app/es/aviso-de-seguridad/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://learn.handstandpro.app/pt/aviso-de-seguranca/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://learn.handstandpro.app/de/sicherheitshinweis/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://learn.handstandpro.app/en/safety-notice/"/>
+  </url>
+  <url>
+    <loc>https://learn.handstandpro.app/de/sicherheitshinweis/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://learn.handstandpro.app/fr/avertissement-securite/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://learn.handstandpro.app/en/safety-notice/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://learn.handstandpro.app/es/aviso-de-seguridad/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://learn.handstandpro.app/pt/aviso-de-seguranca/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://learn.handstandpro.app/de/sicherheitshinweis/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://learn.handstandpro.app/en/safety-notice/"/>
   </url>
   <url>

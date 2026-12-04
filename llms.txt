@@ -81,7 +81,7 @@ Every article is free and complete. Nothing is behind an email or an account.
 - [Handstand : la FAQ complète](https://learn.handstandpro.app/fr/faq-handstand/): Le handstand muscle-t-il ? Peut-on pratiquer enceinte ? Faut-il du matériel ? Toutes les petites questions sur le handstand et sur l'app Handstand Pro.
 - [Le pike pour le handstand, du premier pike débutant jusqu'au press](https://learn.handstandpro.app/fr/pike-handstand/): Le pike au sol, surélevé, puis au mur : la progression que je suis pour monter la tête en bas sans peur, et la compression qui prépare le press. Avec les photos des exercices.
 - [Quels muscles travaille le handstand, et ce qu'il apporte vraiment](https://learn.handstandpro.app/fr/muscles-bienfaits-handstand/): Épaules, avant-bras, gainage : ce que le handstand travaille réellement, ce qu'il n'apporte pas, et ce que les pompes en équilibre ajoutent par-dessus.
-- [À propos de l'auteur](https://learn.handstandpro.app/fr/stephane-perrin/): Plus de six ans de gym enfant sans savoir tenir longtemps un handstand, une minute en 2023, une app portée depuis 2021. Le parcours derrière la méthode Handstand Pro.
+- [À propos de l'auteur](https://learn.handstandpro.app/fr/stephane-perrin/): Plus de six ans de gym enfant sans savoir tenir longtemps un handstand, une minute en 2023, plus en 2026. Le parcours derrière la méthode Handstand Pro.
 - [Avertissement et sécurité](https://learn.handstandpro.app/fr/avertissement-securite/): Les contenus de ce site sont informatifs et ne remplacent pas un avis médical. Précautions avant de commencer, quand arrêter, et ce que valent les durées annoncées.
 - [Les exercices du handstand](https://learn.handstandpro.app/fr/exercices/): Les exercices de l'app Handstand Pro en vidéo, avec les étapes pour les faire et les erreurs à éviter.
 - [Bascules hollow](https://learn.handstandpro.app/fr/exercices/bascules-hollow/): En tenue hollow, tu te balances d'avant en arrière d'un seul bloc, sans casser la forme.
@@ -238,6 +238,17 @@ Every article is free and complete. Nothing is behind an email or an account.
 - [Soltar os calcanhares](https://learn.handstandpro.app/pt/exercicios/soltar-os-calcanhares/): De costas para a parede, com os calcanhares apoiados nela, você empurra com os dedos para soltá-los e achar o ponto de equilíbrio.
 - [Toques alternados de frente para a parede](https://learn.handstandpro.app/pt/exercicios/toques-alternados-de-frente-para-a-parede/): De frente para a parede, uma ponta do pé encosta, depois a outra, e entre as duas você segura o equilíbrio.
 - [Toques alternados em split](https://learn.handstandpro.app/pt/exercicios/toques-alternados-em-split/): De costas para a parede, pernas em split, um pé toca a parede, depois o outro, e entre os dois você se equilibra sem apoio.
+
+## Deutsch
+
+- [Der Handstand-Guide von Handstand Pro](https://learn.handstandpro.app/de/): Kostenlose, konkrete Anleitungen zum Handstand lernen im Erwachsenenalter: Übungen an der Wand, Angst vorm Fallen, realistische Zeiträume.
+- [Handstand lernen: der komplette Guide für Anfänger](https://learn.handstandpro.app/de/handstand-lernen/): Handstand lernen im Erwachsenenalter: Voraussetzungen, Übungen an der Wand, sicher rauskommen, freier Handstand und realistische Zeiträume.
+- [Handstand für Anfänger: so gelingt der erste Handstand](https://learn.handstandpro.app/de/handstand-fuer-anfaenger/): Der erste Handstand beginnt an der Wand, nicht mit dem Aufschwingen. Acht kurze Übungen im Video, in der richtigen Reihenfolge, mit Kriterium für jeden Schritt.
+- [Wie lange dauert es, den Handstand zu lernen?](https://learn.handstandpro.app/de/wie-lange-handstand-lernen/): Ein paar Wochen oder 6 Monate? Wie lange du je nach Ausgangslage wirklich brauchst, die Etappen dazwischen und was die Dauer verändert.
+- [Handstand an der Wand: die 5 Übungen für den Einstieg](https://learn.handstandpro.app/de/handstand-an-der-wand/): Wand hochlaufen, Bauch zur Wand, Rücken zur Wand: 5 Übungen in der richtigen Reihenfolge, mit den Haltezeiten vor dem freien Handstand.
+- [Die Angst vorm Fallen loswerden: sicher aus dem Handstand rauskommen](https://learn.handstandpro.app/de/handstand-angst-vorm-fallen/): Die Angst vorm Fallen bremst mehr Handstände als fehlende Kraft. So lernst du in 1 bis 2 Einheiten, seitlich rauszudrehen wie bei einem halben Rad.
+- [Über den Autor](https://learn.handstandpro.app/de/stephane-perrin/): Mehr als sechs Jahre Turnen, ohne lange im Handstand stehen zu können, 2023 eine Minute, 2026 mehr. Die Geschichte hinter der Methode von Handstand Pro.
+- [Sicherheitshinweis](https://learn.handstandpro.app/de/sicherheitshinweis/): Die Inhalte dieser Website dienen der Information und ersetzen keine ärztliche Beratung. Was du vor und während des Trainings beachten solltest.
 
 ## The app behind the method
 
