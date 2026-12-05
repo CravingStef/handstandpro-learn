@@ -147,7 +147,7 @@ a:focus-visible, button:focus-visible {
   gap: 9px;
   margin-right: auto;
 }
-.brand img { border-radius: 8px; display: block; }
+.brand img { display: block; }
 .site-nav { display: flex; gap: 4px 14px; flex-wrap: wrap; }
 .site-nav a {
   color: var(--ink-2);
