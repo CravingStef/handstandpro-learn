@@ -138,10 +138,7 @@ a:focus-visible, button:focus-visible {
   letter-spacing: .02em;
   text-transform: uppercase;
   text-decoration: none;
-  background: linear-gradient(90deg, var(--a1), var(--a2), var(--a3));
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
+  color: var(--ink);
   display: inline-flex;
   align-items: center;
   gap: 9px;
