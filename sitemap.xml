@@ -62,7 +62,7 @@
   </url>
   <url>
     <loc>https://learn.handstandpro.app/en/learn-handstand/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://learn.handstandpro.app/fr/apprendre-le-handstand/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://learn.handstandpro.app/en/learn-handstand/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://learn.handstandpro.app/es/aprender-parada-de-manos/"/>
@@ -176,7 +176,7 @@
   </url>
   <url>
     <loc>https://learn.handstandpro.app/en/how-to-do-a-handstand-for-beginners/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://learn.handstandpro.app/fr/comment-faire-un-handstand-debutant/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://learn.handstandpro.app/en/how-to-do-a-handstand-for-beginners/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://learn.handstandpro.app/es/como-hacer-parada-de-manos-principiantes/"/>
@@ -532,7 +532,7 @@
   </url>
   <url>
     <loc>https://learn.handstandpro.app/en/wall-handstand-drills/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://learn.handstandpro.app/fr/handstand-contre-le-mur/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://learn.handstandpro.app/en/wall-handstand-drills/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://learn.handstandpro.app/es/parada-de-manos-en-la-pared/"/>
@@ -582,7 +582,7 @@
   </url>
   <url>
     <loc>https://learn.handstandpro.app/en/handstand-bail-out-fear-of-falling/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://learn.handstandpro.app/fr/sortir-du-handstand-peur-de-tomber/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://learn.handstandpro.app/en/handstand-bail-out-fear-of-falling/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://learn.handstandpro.app/es/salir-de-la-parada-de-manos-miedo-a-caer/"/>
@@ -682,7 +682,7 @@
   </url>
   <url>
     <loc>https://learn.handstandpro.app/en/beginner-handstand-mistakes/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://learn.handstandpro.app/fr/erreurs-debutant-handstand/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://learn.handstandpro.app/en/beginner-handstand-mistakes/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://learn.handstandpro.app/es/errores-principiante-parada-de-manos/"/>
@@ -832,7 +832,7 @@
   </url>
   <url>
     <loc>https://learn.handstandpro.app/en/handstand-training-frequency/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://learn.handstandpro.app/fr/programme-frequence-handstand/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://learn.handstandpro.app/en/handstand-training-frequency/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://learn.handstandpro.app/es/programa-frecuencia-parada-de-manos/"/>
@@ -1024,7 +1024,15 @@
     <loc>https://learn.handstandpro.app/fr/kick-up-handstand/</loc>
     <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://learn.handstandpro.app/fr/kick-up-handstand/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://learn.handstandpro.app/fr/kick-up-handstand/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://learn.handstandpro.app/en/kick-up-to-handstand/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://learn.handstandpro.app/en/kick-up-to-handstand/"/>
+  </url>
+  <url>
+    <loc>https://learn.handstandpro.app/en/kick-up-to-handstand/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://learn.handstandpro.app/fr/kick-up-handstand/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://learn.handstandpro.app/en/kick-up-to-handstand/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://learn.handstandpro.app/en/kick-up-to-handstand/"/>
   </url>
   <url>
     <loc>https://learn.handstandpro.app/fr/muscles-bienfaits-handstand/</loc>
@@ -1864,7 +1872,7 @@
   </url>
   <url>
     <loc>https://learn.handstandpro.app/en/exercises/cartwheel-bail/</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://learn.handstandpro.app/fr/exercices/sortie-en-roue/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://learn.handstandpro.app/en/exercises/cartwheel-bail/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://learn.handstandpro.app/es/ejercicios/salida-en-rueda-lateral/"/>
@@ -2224,7 +2232,7 @@
   </url>
   <url>
     <loc>https://learn.handstandpro.app/en/exercises/split-handstand/</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://learn.handstandpro.app/fr/exercices/tenue-en-split/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://learn.handstandpro.app/en/exercises/split-handstand/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://learn.handstandpro.app/es/ejercicios/parada-en-split/"/>
