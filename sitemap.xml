@@ -922,7 +922,7 @@
   </url>
   <url>
     <loc>https://learn.handstandpro.app/fr/faq-handstand/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://learn.handstandpro.app/fr/faq-handstand/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://learn.handstandpro.app/en/handstand-faq/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://learn.handstandpro.app/es/preguntas-frecuentes-handstand/"/>
@@ -1069,6 +1069,12 @@
     <xhtml:link rel="alternate" hreflang="pt" href="https://learn.handstandpro.app/pt/kick-up-parada-de-mao/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://learn.handstandpro.app/de/handstand-aufschwingen/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://learn.handstandpro.app/en/kick-up-to-handstand/"/>
+  </url>
+  <url>
+    <loc>https://learn.handstandpro.app/fr/application-handstand/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://learn.handstandpro.app/fr/application-handstand/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://learn.handstandpro.app/fr/application-handstand/"/>
   </url>
   <url>
     <loc>https://learn.handstandpro.app/fr/muscles-bienfaits-handstand/</loc>
