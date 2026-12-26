@@ -932,7 +932,7 @@
   </url>
   <url>
     <loc>https://learn.handstandpro.app/en/handstand-faq/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://learn.handstandpro.app/fr/faq-handstand/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://learn.handstandpro.app/en/handstand-faq/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://learn.handstandpro.app/es/preguntas-frecuentes-handstand/"/>
@@ -942,7 +942,7 @@
   </url>
   <url>
     <loc>https://learn.handstandpro.app/es/preguntas-frecuentes-handstand/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://learn.handstandpro.app/fr/faq-handstand/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://learn.handstandpro.app/en/handstand-faq/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://learn.handstandpro.app/es/preguntas-frecuentes-handstand/"/>
@@ -952,7 +952,7 @@
   </url>
   <url>
     <loc>https://learn.handstandpro.app/pt/perguntas-frequentes-handstand/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://learn.handstandpro.app/fr/faq-handstand/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://learn.handstandpro.app/en/handstand-faq/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://learn.handstandpro.app/es/preguntas-frecuentes-handstand/"/>
@@ -962,7 +962,7 @@
   </url>
   <url>
     <loc>https://learn.handstandpro.app/de/handstand-faq/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://learn.handstandpro.app/fr/faq-handstand/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://learn.handstandpro.app/en/handstand-faq/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://learn.handstandpro.app/es/preguntas-frecuentes-handstand/"/>
@@ -1074,7 +1074,51 @@
     <loc>https://learn.handstandpro.app/fr/application-handstand/</loc>
     <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://learn.handstandpro.app/fr/application-handstand/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://learn.handstandpro.app/fr/application-handstand/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://learn.handstandpro.app/en/handstand-app/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://learn.handstandpro.app/es/app-parada-de-manos/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://learn.handstandpro.app/pt/app-parada-de-mao/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://learn.handstandpro.app/de/handstand-app/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://learn.handstandpro.app/en/handstand-app/"/>
+  </url>
+  <url>
+    <loc>https://learn.handstandpro.app/en/handstand-app/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://learn.handstandpro.app/fr/application-handstand/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://learn.handstandpro.app/en/handstand-app/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://learn.handstandpro.app/es/app-parada-de-manos/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://learn.handstandpro.app/pt/app-parada-de-mao/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://learn.handstandpro.app/de/handstand-app/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://learn.handstandpro.app/en/handstand-app/"/>
+  </url>
+  <url>
+    <loc>https://learn.handstandpro.app/es/app-parada-de-manos/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://learn.handstandpro.app/fr/application-handstand/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://learn.handstandpro.app/en/handstand-app/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://learn.handstandpro.app/es/app-parada-de-manos/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://learn.handstandpro.app/pt/app-parada-de-mao/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://learn.handstandpro.app/de/handstand-app/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://learn.handstandpro.app/en/handstand-app/"/>
+  </url>
+  <url>
+    <loc>https://learn.handstandpro.app/pt/app-parada-de-mao/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://learn.handstandpro.app/fr/application-handstand/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://learn.handstandpro.app/en/handstand-app/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://learn.handstandpro.app/es/app-parada-de-manos/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://learn.handstandpro.app/pt/app-parada-de-mao/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://learn.handstandpro.app/de/handstand-app/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://learn.handstandpro.app/en/handstand-app/"/>
+  </url>
+  <url>
+    <loc>https://learn.handstandpro.app/de/handstand-app/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://learn.handstandpro.app/fr/application-handstand/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://learn.handstandpro.app/en/handstand-app/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://learn.handstandpro.app/es/app-parada-de-manos/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://learn.handstandpro.app/pt/app-parada-de-mao/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://learn.handstandpro.app/de/handstand-app/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://learn.handstandpro.app/en/handstand-app/"/>
   </url>
   <url>
     <loc>https://learn.handstandpro.app/fr/muscles-bienfaits-handstand/</loc>
